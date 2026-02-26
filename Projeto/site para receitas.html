@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Minhas Receitas</title>
+    <style>
+        
+        .receita-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .receita-conteudo {
+            flex: 1;
+        }
+        
+        .receita-imagem {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        
+        @media (max-width: 600px) {
+            .receita-container {
+                flex-direction: column;
+            }
+            .receita-imagem {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="menu-principal">Lista de Receitas</h1>
+    <p>Escolha uma de nossas deliciosas opções abaixo:</p>
+    <ul>
+        <li><a href="#receita-ovos">Ovos Mexidos</a></li>
+        <li><a href="#receita-macarronada">Macarronada Simples</a></li>
+        <li><a href="#receita-frango">Frango Frito Crocante</a></li>
+    </ul>
+
+    <hr>
+
+
+    <div class="receita-container" id="receita-ovos">
+        <div class="receita-conteudo">
+            <h1>Ovos mexidos</h1>
+            <p>Receita de um delicioso ovo mexido rápido e prático.</p>
+            
+            <h2>Ingredientes</h2>
+            <ul>
+                <li>4 ovos</li>
+                <li>1 colher (sopa) de manteiga</li>
+                <li>100ml leite</li>
+                <li>sal a gosto</li>
+            </ul>
+            
+            <h2>Modo de Preparo</h2>
+            <ol>
+                <li>Passe toda a manteiga no fundo de uma frigideira e coloque os ovos sobre a manteiga.</li>
+                <li>Quebre os ovos em uma tigela e misture com o leite e o sal.</li>
+                <li>Coloque a mistura na frigideira e mexa de tempos em tempos até chegar ao ponto.</li>
+                <ul>
+                    <li>Não frite demais, pois o ovo mexido deve ficar úmido e cremoso.</li>
+                    <li>Prove o sal ao final da receita e acrescente mais se desejar.</li>
+                </ul>
+            </ol>
+
+            <p>👉 <a href="https://www.tudogostoso.com.br/receita/119423-ovos-mexidos-de-cafe-da-manha.html" target="_blank">Clique aqui para ver a receita</a></p>
+            <p><a href="#menu-principal">⬅️ Voltar para a lista</a></p>
+        </div>
+        <img src="imagem/ovo_mexido.jpg" alt="Foto de Ovos Mexidos" class="receita-imagem">
+    </div>
+
+    <hr>
+
+
+    <div class="receita-container" id="receita-macarronada">
+        <div class="receita-conteudo">
+            <h1>Macarronada Simples</h1>
+            <p>Macarrão ao molho vermelho e carne moída.</p>
+            
+            <h2>Ingredientes</h2>
+            <ul>
+                <li>500g de macarrão (espaguete ou penne)</li>
+                <li>300g de carne moída</li>
+                <li>1 sachê de molho de tomate</li>
+                <li>1 cebola picada e 2 dentes de alho</li>
+                <li>Sal e queijo ralado a gosto</li>
+            </ul>
+            
+            <h2>Modo de Preparo</h2>
+            <ol>
+                <li>Cozinhe o macarrão em água fervente com um pouco de sal até ficar al dente.</li>
+                <li>Em uma panela separada, refogue a cebola e o alho em um fio de óleo.</li>
+                <li>Adicione a carne moída e refogue até dourar.</li>
+                <li>Coloque o molho de tomate, tempere com sal e deixe ferver por 5 minutos.</li>
+                <li>Despeje o molho sobre o macarrão cozido e finalize com queijo ralado.</li>
+            </ol>
+
+            <p>👉 <a href="https://www.tudogostoso.com.br/receita/305442-macarrao-com-carne-moida-facil-e-rapido.html" target="_blank">Clique aqui para ver a receita</a></p>
+            <p><a href="#menu-principal">⬅️ Voltar para a lista</a></p>
+        </div>
+        <img src="imagem/macarrao.jpeg" alt="Foto de Macarronada" class="receita-imagem">
+    </div>
+
+    <hr>
+
+
+    <div class="receita-container" id="receita-frango">
+        <div class="receita-conteudo">
+            <h1>Frango Frito Crocante</h1>
+            <p>Pedaços de frango suculentos por dentro e super crocantes por fora.</p>
+            
+            <h2>Ingredientes</h2>
+            <ul>
+                <li>1 kg de frango em pedaços (coxa, sobrecoxa ou peito)</li>
+                <li>2 xícaras de farinha de trigo</li>
+                <li>Suco de 1 limão</li>
+                <li>Sal, pimenta-do-reino e alho em pó a gosto</li>
+                <li>Óleo suficiente para fritar</li>
+            </ul>
+            
+            <h2>Modo de Preparo</h2>
+            <ol>
+                <li>Tempere os pedaços de frango com o limão, sal, pimenta e o alho. Deixe descansar por 30 minutos.</li>
+                <li>Passe os pedaços de frango na farinha de trigo, apertando bem para a farinha grudar.</li>
+                <li>Aqueça o óleo em uma panela funda (fogo médio).</li>
+                <li>Frite os pedaços de frango até ficarem bem dourados e crocantes.</li>
+                <li>Retire do óleo e deixe escorrer em papel toalha.</li>
+            </ol>
+
+            <p>👉 <a href="https://www.estadao.com.br/paladar/receita/frango-frito/" target="_blank">Clique aqui para ver a receita</a></p>
+            <p><a href="#menu-principal">⬅️ Voltar para a lista</a></p>
+        </div>
+        <img src="imagem/frango.jpg" alt="Foto de Frango Frito" class="receita-imagem">
+    </div>
+
+</body>
+</html>
